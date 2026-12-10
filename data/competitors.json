@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "company": "한국콜마",
+      "type": "disclosure",
+      "title": "최대주주등소유주식변동신고서",
+      "date": "2026-12-10",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800806"
+    },
+    {
+      "company": "이미인",
+      "type": "news",
+      "title": "이미인, “화장품에 디저트 감성을 담다” - 주간신문씨엠엔",
+      "date": "2026-12-10",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhUEFxRzJILVdiN1JCZEZSZk5JaktSVTRZOUFWMzZvVmtqUV9UdmNFMFViQmk4SUhheWlZWDZENUpzUW9PaDJLUTNCMUdONFJrWHFFTWgzN3JnNEVLbUpVX3g3TFJQbG9jckdz?oc=5"
+    },
     {
       "company": "엔코스",
       "type": "news",
@@ -84,6 +98,13 @@
       "title": "화장품·콘텐츠·관광주 동반 상승··· 한중 FTA 타결에 중국 소비주 뜬다 - 그린포스트코리아",
       "date": "2026-11-23",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEZmp5RVVaV1cwcEdCZ2pFa3dZRU80QjBjSzgtOU1Ec2J6N0pMMXg4SHF6c2psVUs1aGFtQl9FVmRYckxnZ3VyZXp1Um9xX1AyYmxWUi04SXhBSGY4QXJjZkNSMlQ2b0Ewd05rRjhqc2h2dm1OcVHSAXpBVV95cUxOMGN2dEt2VzRwWmUyaEc3Rl9WT2NfdHdFbGdVSmtmNGRfQ0N5VmswWXlUcTZzbzVYS1MyNFc0bFM1OVM4Qkl0Qi1hQXdPYnNnTFgtOUtkeWsxQVhQS3RPZXVpV2lJclpzc2hzTEVPSGs2NGgwWVhBNkZRUQ?oc=5"
+    },
+    {
+      "company": "잉글우드랩",
+      "type": "news",
+      "title": "화장품신문 (Beautynury.com) :: [기업분석] 잉글우드랩, 3Q 매출 457억원…전년比 26.1% - 뷰티누리",
+      "date": "2026-11-23",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IeE1jTm5mUUpuZGc0MWR4OGZfM3o1dTdBTXF5a2VVaUpIZExrMXBnWG5qZTdMNThzNkpVNWRmMmh1bnZRczJuUGtwRl9XcVZ2Y3dPMlZoYk5MTjFzamxz?oc=5"
     },
     {
       "company": "코스메카코리아",
