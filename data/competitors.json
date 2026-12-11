@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "company": "코스맥스",
+      "type": "disclosure",
+      "title": "유상증자결정(종속회사의주요경영사항)",
+      "date": "2026-12-11",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801366"
+    },
+    {
+      "company": "코스맥스",
+      "type": "disclosure",
+      "title": "타법인주식및출자증권취득결정",
+      "date": "2026-12-11",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801239"
+    },
+    {
+      "company": "코스맥스",
+      "type": "disclosure",
+      "title": "금전대여결정",
+      "date": "2026-12-11",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801214"
+    },
+    {
+      "company": "코스맥스",
+      "type": "disclosure",
+      "title": "금전대여결정",
+      "date": "2026-12-11",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801196"
+    },
+    {
+      "company": "코스맥스",
+      "type": "disclosure",
+      "title": "타인에대한채무보증결정",
+      "date": "2026-12-11",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801174"
+    },
+    {
+      "company": "코스맥스",
+      "type": "disclosure",
+      "title": "타인에대한채무보증결정",
+      "date": "2026-12-11",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801137"
+    },
     {
       "company": "한국콜마",
       "type": "disclosure",
@@ -91,6 +133,13 @@
       "title": "[특징주] 제닉, 반도체 약세 속 화장품 테마 수급 쏠림에 1만6,700원선 돌파…10.07%↑ - 와이드경제",
       "date": "2026-11-25",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nVFpWSHFjMEduN3BrRlRRMkdZaXNHcTRMVnR1YTdjcGR6S2pZNW1PRmw4b0xHWTZRSXB5bDZxdUgtQTBUVWt0NGRPSkZNMzVwdjY1bG1FSHB1bW9kU0hESzFZWUM3SmdMVV96Ng?oc=5"
+    },
+    {
+      "company": "한국콜마",
+      "type": "news",
+      "title": "서울여대-한국콜마, 화장품 R&D 산학협력 - THE K BEAUTY SCIENCE",
+      "date": "2026-11-25",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xN2hsQ19ZeDdJWVhhUFdfTFZHUGg5c0dGWmhBTi1GUEZsXzZvRjZ2VWFSb3c0OV9iWWZKb2pKTmxsaWJxRW5CWW5KZTMySFhBemZBMng0aFRmeS1FSFVyQUJJeklXVWZfZWc?oc=5"
     },
     {
       "company": "그린코스",
