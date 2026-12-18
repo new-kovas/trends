@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "company": "코스맥스",
+      "type": "disclosure",
+      "title": "[기재정정]타인에대한채무보증결정",
+      "date": "2026-12-17",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800279"
+    },
     {
       "company": "한국콜마",
       "type": "disclosure",
@@ -56,6 +63,13 @@
       "title": "주주명부폐쇄기간또는기준일설정",
       "date": "2026-12-16",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900139"
+    },
+    {
+      "company": "제닉",
+      "type": "news",
+      "title": "[서치 e종목] 제닉, 내년 제품군 확대·신규 고객사 확보로 성장 전망…주가 반등? - 데일리인베스트",
+      "date": "2026-12-16",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCUmgxMVgtLTNyamJuSDdMZlZPOUhLNXRnX1ZLRjNzNGd4Y2x5TFRCanhObndkZmdhdmlnUERWNkNiYzNLd2xnSHhKOHBoSlJYVnl0S2QtLTBoMDFPSFI1dE93ZXJuNHNpS0pJ0gFvQVVfeXFMT250VGlxRkpOZzZYZndDekZ2eVhNWlRkUzVvaHdjYXhOQU8yc3pCMkp5UTlNYm9WUEpRYTZJSmtSeVQwMy1zZmlVQmNOUVF4M2ZzOHlpRjJjcXRjY25ZNXg3a3d6RGpYSFlBbW43OWVN?oc=5"
     },
     {
       "company": "씨앤씨인터내셔널",
