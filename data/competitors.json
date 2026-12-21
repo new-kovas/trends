@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "company": "그린코스",
+      "type": "news",
+      "title": "올리브영 크림 45개 라벨 보니…10개 중 4개는 '콜마·코스맥스' - 헬스경향",
+      "date": "2026-12-20",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IcDIxMzdteWpLNk56eE1md3lPZV9OZldva0FWcUNnMG16QXZzLV9tdG5JZlppVm5laF9EMFBZRWRuWHZLd1M2a2p3WW1FZGpMcTVFcE1WazBRRkVqRVJ2TG8yQVI2R0pQWE5z?oc=5"
+    },
     {
       "company": "코스맥스",
       "type": "disclosure",
