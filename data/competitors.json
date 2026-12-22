@@ -1,12 +1,33 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "company": "씨앤씨인터내셔널",
+      "type": "disclosure",
+      "title": "대표이사변경",
+      "date": "2026-12-21",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900487"
+    },
+    {
+      "company": "씨앤씨인터내셔널",
+      "type": "disclosure",
+      "title": "임시주주총회결과",
+      "date": "2026-12-21",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900470"
+    },
     {
       "company": "그린코스",
       "type": "news",
       "title": "올리브영 크림 45개 라벨 보니…10개 중 4개는 '콜마·코스맥스' - 헬스경향",
       "date": "2026-12-20",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IcDIxMzdteWpLNk56eE1md3lPZV9OZldva0FWcUNnMG16QXZzLV9tdG5JZlppVm5laF9EMFBZRWRuWHZLd1M2a2p3WW1FZGpMcTVFcE1WazBRRkVqRVJ2TG8yQVI2R0pQWE5z?oc=5"
+    },
+    {
+      "company": "엔코스",
+      "type": "news",
+      "title": "[단독] K뷰티 열풍에 몸값 3배…웰투시, 엔코스 매각 시동 - 한국경제",
+      "date": "2026-12-20",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KV2RVNXV0TWozRVRmM3VlOHJJQ3hpc1J0WFMwS21kS3NJUE5PdEswV21IcWZrN0tkNkZJa042cF9Gc2N6SmxqTVR0QThLVzdJcGdSQXVESHc2Zw?oc=5"
     },
     {
       "company": "코스맥스",
@@ -385,6 +406,13 @@
       "title": "화장품 만들기 전 피부 안전성 확인…한국콜마, AI기술 개발 - 연합뉴스",
       "date": "2026-11-18",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wQ2hhWXc0MXpXanN0X0NtMTB1OTJGdm9TX3NpOU5abnVsWnlrUkFzQlRFa3djdGlCTGZhM3VpelFxRzl6U3Zqam9TZ0ZCWTlMSmhhbm5HazVBRzDSAWBBVV95cUxNc3JGTEFILWY0SzczZFJ3R0tYVDR4a0dPaUhrUFRiSTNqb1NxOE5pZHV5NWt6dEJmcjUycHlSeVM0emUxcEYyQ2VmM0xGYVV2TTRlaUFrWXpCVkdyWVJ1clA?oc=5"
+    },
+    {
+      "company": "코스맥스",
+      "type": "news",
+      "title": "코스맥스, ‘2026 세계일류상품’ 3건 동시 선정 화장품 업계 최다 기록 - 코스인코리아닷컴",
+      "date": "2026-11-18",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91aFRQT0psZlAzU0hQazVyTHVjYjRJR3NHSG1jdmVHTDZxd0JPd19xTnJudHZkQ1FDMlB4anlmLWpkbE9HWjFnNnJYWm5wR0lfQWJnZmxNc2MxZWFSX050M2szNA?oc=5"
     },
     {
       "company": "씨앤씨인터내셔널",
