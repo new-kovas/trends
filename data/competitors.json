@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "company": "코스메카코리아",
+      "type": "disclosure",
+      "title": "합병등종료보고서(자산양수도)",
+      "date": "2026-12-24",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000524"
+    },
+    {
+      "company": "씨앤씨인터내셔널",
+      "type": "news",
+      "title": "화장품신문 (Beautynury.com) :: 씨앤씨인터내셔널, 허필중 각자대표이사 선임 - 뷰티누리",
+      "date": "2026-12-22",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxZ3BubFhTeTg1REJwelJzdXYtSmd2QUp2WG1LdXRqMzV6a1E0UGtDTHNUUGwzVmpmM2Myd1FkQU9fMy1LRXVLUDNmRi02ZVpzRnJtbmpLcXA1ck85Wmp3?oc=5"
+    },
     {
       "company": "씨앤씨인터내셔널",
       "type": "disclosure",
@@ -609,6 +623,13 @@
       "title": "코스메카코리아, 매출 신기록에도 이익 지난해 수준…잉글우드랩 부진 - 프라임경제",
       "date": "2026-11-06",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xMFJ5dURUZ2pFVnZoNWdmeXd0c3JjcGZ5aVlCZnd0U2o2WmlVR1JsbktHcHV0bVZwUWp1ZFdpeFRtX19hVTRCdmtGb1hycHpTVzNmTW8tekNpUzlPTFU0LXdqRkV5NkxQQjdlUUlBVl9ZUQ?oc=5"
+    },
+    {
+      "company": "제닉",
+      "type": "news",
+      "title": "제닉(123330)저점을 줄때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략. - ThinkPool",
+      "date": "2026-11-05",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QcHJXT21NMEU2OVhfMlRpZklxM2xYOEZRaVI0NlZLdEYxOG1xQTlxN19pMVFsQVdMMEdKdXhOMWNVbGoxMHZrTE9TY1gyWlVCT00yT2lpTmtSZWVz?oc=5"
     },
     {
       "company": "엔코스",
