@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "company": "한국콜마",
+      "type": "news",
+      "title": "한국콜마, 화장품 ODM 업계 최초 유튜브 '실버버튼' - 연합뉴스",
+      "date": "2026-12-28",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QNWVxS1NUWHVCdVpQVlpxYnVIWTlyek04TUpuWTdkLXNMLVd4LW4wOTE5X3E2YnZDMGYxbzhfVzFJQjVMRlp0Nlp0am1uZmhpX1JTdjB0TDdodnfSAWBBVV95cUxPSVQ4MnNxbkF0VTFESzZBT1hzckt5Y0pwUjFEQUxQWWZ4QXdnR1lMb3BkS05jbjljVjRrR2lNaHpnYUx6a1EtYVFKWUdON2FPOEZxc3l2LS1BTGRDVW9ZM1Q?oc=5"
+    },
     {
       "company": "코스메카코리아",
       "type": "disclosure",
@@ -217,6 +224,20 @@
       "title": "'실적 부진' 씨앤씨인터내셔널, 창업주 배은철 1년 만에 이사회 복귀 추진 - 뉴스1",
       "date": "2026-12-10",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OZFNpTl9tWnBtRlgxUmw4SkxVUWJDd0RTb2dJT0R5T0t6dFEtakRlTjhfeWE0dGdtbkhYLW9NU2NyZDZYazBYNkE5NE9aMmExWnJTR2o0alppOE5ZTXNn?oc=5"
+    },
+    {
+      "company": "코스메카코리아",
+      "type": "news",
+      "title": "코스메카코리아, 협력사 간담회 3차례 개최·2027년 공급망 ESG 관리 확대 - 코스인코리아닷컴",
+      "date": "2026-12-10",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jNmVDZFIzRTVRdnQxbk5oOWYtQnBsXzJfcVdXSFNCUXk3c0pSOXJRdXhPTnR1VXBfdnJUdkQtRU5DVTgtNnJsYnJPbHhzYnowMVJmQ2hTeW5hZjlUM3UyQVctTQ?oc=5"
+    },
+    {
+      "company": "씨앤씨인터내셔널",
+      "type": "news",
+      "title": "주가로 읽는 K-뷰티 ODM주: 주가·수급 ‘제각각’...씨앤씨인터내셔널, 외국인 지분율 최저 - 뷰티경제",
+      "date": "2026-12-10",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12dklHT0I0RDVDSE9TZjd5UzZPdjg0U1NYVEVYMEE2ZDNHY2pLdEdRZEJIWTFJUVREVFBNSks1aU56VWJEMlVzeU5tT0hXcnpTYkVobks1SWZFeE9iRUdyMTFUcGpsTTQ4cEE?oc=5"
     },
     {
       "company": "엔코스",
